@@ -1,0 +1,40 @@
+/* RESET DE CONFIGURAÇÕES NAVEGADOR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-position: 0%;
+    background-image: url("assets/selva.jpeg")
+}
+
+h1 {
+    text-align: center;
+    margin: 15px 0;
+    color: rgb(255, 255, 255);
+}
+
+p {
+    text-align: center;
+    color: rgb(255, 255, 255)
+}
+
+a {
+    display: block;
+    text-align: center;
+    margin: 15px 0;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    margin: 20px auto;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: rgb(255, 0, 0);
+    border-radius: 10px;
+    cursor: pointer;
+}
